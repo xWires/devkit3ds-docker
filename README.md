@@ -5,3 +5,5 @@ This is a Docker image based on [devkitpro/devkitarm](https://hub.docker.com/r/d
 Extra tools:
 - `bannertool`
 - `makerom`
+
+The image is available at `ghcr.io/xwires/devkit3ds-docker`. Check the [releases page](releases/latest) for the latest version.
